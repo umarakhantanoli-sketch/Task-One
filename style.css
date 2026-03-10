@@ -1,0 +1,52 @@
+* {
+    /* height: 200px; */
+    font-weight: 100;
+    font-size: 30px;
+    text-align: center;
+    margin-top: 4px;
+    padding-top: 10px;
+}
+.main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-left: 10px;
+    margin-bottom: 30px;
+
+}
+
+.main p1 {
+    background-color: gray;
+    height: 300px;
+    width: 15vw;
+}
+
+.main p2 {
+    background-color: gray;
+    height: 300px;
+    width: 50vw;
+}
+
+.main p3 {
+    background-color: gray;
+    height: 300px;
+    width: 15vw;
+
+}
+
+header {
+    height: 80px;
+    width: 100vw;
+}
+
+p {
+    height: 80px;
+    width: 100vw;
+    margin-top: 25px;
+}
+
+footer {
+    height: 80px;
+    width: 100vw;
+
+}
